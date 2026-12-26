@@ -2,7 +2,7 @@
 
 Effective date: 26 December 2026
 
-Camenora is provided by [DEVELOPER NAME].
+Camenora is provided by Anurag Neema.
 
 ## Camera and photos
 The camera is used to show the viewfinder and take photos. Photos are processed
@@ -11,9 +11,9 @@ record audio or video.
 
 ## Location
 If you allow it, Camenora reads your precise location while you are using the
-camera screen, to print coordinates on your photo. You can turn this off in the
-app or in your device settings. We do not send your coordinates to our servers.
-Coordinates printed on a photo are visible to anyone you share it with.
+camera screen, to print coordinates on your photo. This is optional. You can turn
+it off in the app or in your device settings. We do not send your coordinates to
+our servers. Coordinates printed on a photo are visible to anyone you share it with.
 
 ## Captions and timestamps
 Captions, places and timestamps are added to your photo on your device. We do
@@ -36,10 +36,12 @@ You can reset or delete your advertising ID in your Android settings.
 We have no accounts and keep no copy of your photos or location. Saved photos
 stay on your device until you delete them. Temporary files are kept in the app's
 cache, which you can clear in device settings or by uninstalling the app. Data
-collected by Google is retained under Google's policies.
+collected by Google is retained under Google's policies. If you email us, we use
+your address and message only to reply, and delete them on request.
 
 ## Children
-Camenora is not directed at children under 13.
+Camenora is intended for users aged 13 and over. It is not directed at children
+under 13.
 
 ## Changes and contact
-Updates will be posted on this page. Questions: [SUPPORT EMAIL]
+Updates will be posted on this page. Questions or deletion requests: anu6neema@gmail.com
